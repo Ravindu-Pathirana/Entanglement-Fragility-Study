@@ -1,0 +1,14 @@
+# Python 3.12
+ipykernel==7.4.0
+jupyterlab==4.7.0
+matplotlib==3.11.2
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.2
+pillow==13.0.0
+pylatexenc==2.11
+pypdf==7.4.2
+qiskit==2.6.3
+qiskit-aer==0.18.4
+scipy==1.18.1
+# SpinQit is only needed to run circuits from code on the SpinQ machine. Install it on the lab PC from SpinQ.

@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Excel lock files, and files made while rebuilding the workbook
+~$*
+lab/.build_tmp.xlsx
+lab/SpinQ_lab_results_backup_*.xlsx
+
+# Output of prog1.ipynb
+notebooks/counts.csv
+notebooks/fidelity_results.csv
+notebooks/fidelity_vs_depth.png
+notebooks/circuit_*_k*.png
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+CLAUDE.local.md
